@@ -13,5 +13,8 @@ The client ID of your bot's application.
 The token of the bot application that will be used to log into Discord. You can create or find one on the [developer portal](https://discordapp.com/developers).
 
 **`prefix`** `[Array<["!"]>]`  
-An array of one or more prefix(es) that the bot will respond to. By default, it is set as `!`, but it can be changed/more can be added. Regardless of what's added here, the bot will also reply to mentions.
+An array of one or more prefix(es) that the bot will respond to. By default, it is set as `!`, but it can be changed/more can be added. Regardless of what's added here, the bot will also reply to mentions, unless set not to (see below).
+
+**`replyToMentions`** `[Boolean<true>]`  
+Whether the bot should also reply to mentions as a prefix or not. Set to `true` by default.
 
