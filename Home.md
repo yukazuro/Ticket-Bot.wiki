@@ -1,0 +1,1 @@
+Welcome to the Ticket Bot wiki. You can find a guide on getting started, a command list, and more (such as contribution guides, coming soon).
