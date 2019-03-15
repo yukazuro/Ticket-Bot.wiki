@@ -6,6 +6,12 @@ There are two configuration files, explained below.
 This guide will explain how to customize both correctly.
 
 ## `config.json`
+**`clientId`** `String`  
+The client ID of your bot's application.
 
 **`token`** `[String]`  
 The token of the bot application that will be used to log into Discord. You can create or find one on the [developer portal](https://discordapp.com/developers).
+
+**`prefix`** `[Array<["!"]>]`  
+An array of one or more prefix(es) that the bot will respond to. By default, it is set as `!`, but it can be changed/more can be added. Regardless of what's added here, the bot will also reply to mentions.
+
